@@ -1,0 +1,29 @@
+Package: spacecRaft
+Title: Optimal Temporal Design Tools
+Version: 0.0.1.0
+Authors@R: 
+    c(
+        person("Anne-Charlotte", "Belloeil", email = "acbelloeil@gmail.com", role = c("aut", "cre")),
+        person("Kristopher", "Preacher", role = "aut")
+    )
+Description: Provides an integrative hub for optimal temporal-design study
+    planning. Implements the algorithm of Belloeil, Preacher, and Tomarken
+    (in prep) to identify measurement schedules that maximize statistical
+    efficiency in longitudinal research while honoring user-specified
+    constraints. By optimizing the spacing of occasions, the package helps
+    researchers capture dynamic change processes more efficiently.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    gtools,
+    MASS,
+    minpack.lm,
+    nlme,
+    progress,
+    R.utils,
+    scales
+Config/roxygen2/version: 8.0.0
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
